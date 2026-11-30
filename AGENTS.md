@@ -8,6 +8,28 @@
 - If mise also cannot provide the binary, report the blocker. Do not install
   tools or change mise configuration automatically.
 
+## Git commits
+
+Write commit messages following the Angular commit convention:
+
+```text
+<type>(<scope>): <summary>
+
+<body>
+
+<footer>
+```
+
+- `type` is one of `build`, `ci`, `docs`, `feat`, `fix`, `perf`, `refactor`,
+  `test`, or `chore`.
+- `scope` is optional and names the affected area, e.g. `deps` or `ansible`.
+- Write the summary in the imperative present tense, lowercase, with no
+  trailing period, and keep the header under 100 characters.
+- Use the body to explain the motivation for the change, when useful.
+- Mark breaking changes with `!` after the type/scope and a
+  `BREAKING CHANGE: <description>` footer. Reference issues in the footer,
+  e.g. `Closes #123`.
+
 ## Infrastructure safety
 
 Allow infrastructure code edits, linting, syntax checks, validation, and
