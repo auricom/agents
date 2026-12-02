@@ -8,6 +8,18 @@
 - If mise also cannot provide the binary, report the blocker. Do not install
   tools or change mise configuration automatically.
 
+## Shell commands for the user
+
+- The user's interactive shell is fish. Write every command meant for the
+  user to copy, paste, or run in fish syntax, e.g. `set -x VAR value`,
+  `(cmd)` for command substitution, `; and` / `; or` or `&&` / `||`, and
+  `if ...; end` blocks.
+- Label such code blocks as `fish`, not `bash` or `sh`.
+- Use bash or POSIX sh only for files that are explicitly shell scripts, such
+  as `*.sh` files, shebang scripts, CI steps, or Makefiles.
+- This applies to commands shown to the user. Your own tool calls may use
+  whatever shell the tool provides.
+
 ## Git commits
 
 Write commit messages following the Angular commit convention:
