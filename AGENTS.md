@@ -42,6 +42,12 @@ Write commit messages following the Angular commit convention:
   `BREAKING CHANGE: <description>` footer. Reference issues in the footer,
   e.g. `Closes #123`.
 
+## Pull request merges
+
+- Always squash-merge pull requests, e.g. `gh pr merge --squash`. Never create
+  a merge commit or rebase-merge, even if the repository allows it.
+- Write the squashed commit message using the Angular convention above.
+
 ## Infrastructure safety
 
 Allow infrastructure code edits, linting, syntax checks, validation, and
